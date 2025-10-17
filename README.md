@@ -101,7 +101,7 @@ for review in reviews:
     doc = nlp(review)
     print(f"\nReview: {review}")
     
-    # Extract entities
+    #  entities
     for ent in doc.ents:
         print(f"Entity: {ent.text} | Label: {ent.label_}")
     
@@ -118,3 +118,7 @@ for review in reviews:
 
 print(f"Precision: {precision:.3f}")
 print(f"Recall: {recall:.3f}")
+
+
+
+
